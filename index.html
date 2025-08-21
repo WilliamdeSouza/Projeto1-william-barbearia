@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gênesis Barbearia</title>
+    <link rel="shortcut icon" href="imagens/barber-pole.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root{
+            --primary: #1a1a1a;
+            --secondary: #d4af37;
+            --accent: #8b0000;
+            --light: #333;
+        }
+
+        body{
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: var(--light);
+            color: var(--primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,h2,h3,h4{
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .container{
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn{
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0,3s ease;
+        }
+    </style>
+</head>
+<body>
+    <!--header-->
+    <header>
+        <div class="container header-container">
+            <div  class="logo">
+                <i class="fas fa-cut"></i>
+                <h1>Barbearia <span>Gênesis</span></h1>
+            </div>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#gallery">Galeria</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="mobile-menu" id="mobileMenu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!--Hero section-->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <h2>Estilo, tradição e modernidade</h2>
+            <p>Na Gênesis, combinamos tradição e modernidade para oferecer a melhor experiência em cuidados masculino</p>
+            <a href="#contact" class="btn">Agendar Hórario</a>
+        </div>
+    </section>
+    <!--Sobre-->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-litle">
+                <h2>Sobre</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>05 anos de excelência nos cortes</h3>
+                    <p>Fundada em 2020 a Gênesis nasceu na paixão por cortes de cabelos e barbas impecáveis.
+                       Nossa missão é proporcionar uma experiência onde a tradição e a modernidade se encontram.</p>
+                    <p>A barbearia Gênesis foi feita para atender a sua necessidade e melhorar a sua aparência e elevar a sua alto-estima.</p>
+                    <p>No coração da cidade, nosso espaço foi cuidadosamente projetado para oferecer conforto e estilo, criando o ambiente perfeito para relaxar enquanto cuidamos da sua aparência.</p>
+                    <a href="#services" class="btn">Nossos Serviços</a>
+                    <div class="about-image">
+                        <img src="imagens/barbearia 01.avif" alt="Interior da barbearia">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Serviços-->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-litle">
+                <h2>Tabela de Valores</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-scissors"></i>
+                    </div>
+                    <h3>Corte Simples</h3>
+                    <p>Corte profissional com técnicas modernas e acabamento perfeito.</p>
+                    <div class="price">R$ 17</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-air-freshener"></i>
+                    </div>
+                    <h3>Corte Disfarçado</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="price">R$ 20</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <h3>Corte Máquina e Tesoura</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="price">R$ 25</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Barba Desenhada</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+                    <div class="price">R$ 13</div>
+                    <div class="service-card">
+                        <div class="service-">
+                            <i class="fas fa-paint-br"></i>
+                        </div>
+                    </div>
+                    <h3>Reflexo</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="price"> R$ 70</div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                    </div>
+                    <h3>Nevou</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <div class="price">R$ 80</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossa Galeria</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="imagens/Corte de cabelo.avif" alt="corte de cabelo">
+                </div>
+                <div class="gallery-item">
+                    <img src="imagens/Fazendo a barba.avif" alt="fazendo a barba">
+                </div>
+                <div class="gallery-iten">
+                    <img src="imagens/corte de cabelo 2.avif" alt="interior da barbearia">
+                </div>
+                <div class="garelly-item">
+                    <img src="imagens/produtos da barbearia.jpg" alt="produtos da barbearia">
+                </div>
+                <div class="gallery-item">
+                    <img src="imagens/detalhando a barba.avif" alt="detalhe da barba">
+                </div>
+                <div class="gallery-item">
+                    <img src="imagens/barbeiro.avif" alt="barbeiro">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Contato-->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Entre em contato</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Endereço</h4>
+                            <p>Rua Saraíva de Carvalho, 13 - QD 70 - Guaxindiba, São Gonçalo -<br>Rio de Janeiro, RJ</p>
+                        </div>
+                    </div>
+                    <div class="contact-iten">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Telefone</h4>
+                            <p>(21) 97059-0858</p>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>marllonmartins004@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horário de Funcionamento</h4>
+                                <p>Terça a Quinta das 09h ás 19<br>Sexta, Sábado 08h ás 20h<br>Domingo de 08h ás 12h<br>Segunda Feria somente com hora marcada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                     <div class="contact-form">
+                          <h3>Agende seu Horário</h3>
+                          <form method="post">
+                            <div class="form-group">
+                                <input type="nome" name="nome" placeholder="DIGITE SEU NOME">
+                            </div>
+                            <div class="form-group">
+                                <input type="e-mail" name="email" placeholder="DIGITE SEU E-MAIL">
+                            </div>
+                            <div class="form-group">
+                                <input type="telefone" placeholder="DIGITE SEU TELEFONE">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="text" placeholder="SERVICO DESEJADO">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="ENVIE SUA MENSAGEM"></textarea>
+                            </div>
+                            <button type="submit" class="btn">ENVIAR</BUtton>
+                          </form> 
+                    </div>
+            </div>
+        </div>
+    </section>
+    <!--Footer-->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">
+                    <i class="fas fa-cut"></i>
+                    <h1>Barbearia <span>Gênesis</span></h1>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1EszAugSMM/"> <i class="fab fa-facebook-f"></i>Facebook</a>
+                    <a href="https://www.instagram.com/o_mldocorte?igsh=MWt0cjJydG5uM2c1OA=="> <i class="fab fa-instagram"></i>Instagram</a>
+                    <a href="https://wa.me/+5521970590858"><i class="fab fa-whatsapp"></i>WhatApp</a>
+                    <a href="https://x.com/marllon_2m?s=11"> <i class="fab fa-twitter"></i>X</a>
+                </div>
+            </div>
+            <div class="copyright">
+               &copy;2025 Gênesis Barbearia. Todos os direitos reservados
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
